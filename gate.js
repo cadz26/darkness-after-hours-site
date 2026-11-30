@@ -1,0 +1,1 @@
+const g=document.getElementById("gate"),c=document.getElementById("content");document.getElementById("enter").addEventListener("click",()=>{g.classList.add("hidden");c.classList.remove("hidden");});document.getElementById("leave").addEventListener("click",()=>{c.classList.add("hidden");g.classList.remove("hidden");window.scrollTo(0,0);});
